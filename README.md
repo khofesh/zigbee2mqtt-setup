@@ -38,13 +38,13 @@ mosquitto_sub -d -t testTopic
 ## mqtt sub
 
 ```shell
-mosquitto_sub -d -t testTopic
+./sub.sh
 ```
 
 ## mqtt pub
 
 ```shell
-mosquitto_pub -h 192.168.68.116 -d -t testTopic -m "Hello world!" -u USERNAME -P PASSWORD
+./pub.sh
 ```
 
 ## zigbee
