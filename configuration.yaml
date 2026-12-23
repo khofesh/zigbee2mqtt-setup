@@ -24,7 +24,13 @@ advanced:
 frontend:
   enabled: true
   port: 8081
+  host: 0.0.0.0
   base_url: /
+  # Store the token in data/secret.yaml instead of this file
+  auth_token: '!secret.yaml frontend_auth_token'
+  # Paths inside the container (./data is mounted at /app/data)
+  ssl_cert: /app/data/ssl/cert.pem
+  ssl_key: /app/data/ssl/key.pem
 homeassistant:
   enabled: false
 onboarding: true
