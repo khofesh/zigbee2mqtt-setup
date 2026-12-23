@@ -6,6 +6,7 @@ services:
     network_mode: host
     environment:
       TZ: Asia/Jakarta
+      Z2M_ONBOARD_URL: http://0.0.0.0:8081
     volumes:
       - ./data:/app/data
       - /run/udev:/run/udev:ro
